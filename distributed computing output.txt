@@ -1,0 +1,44 @@
+⏱️  Simulation Cycle 1
+
+--- Checking Bin Status ---
+Bin 1 (Community Park) → Fill Level: 6%
+Bin 2 (Downtown) → Fill Level: 10%
+Bin 3 (Residential Area) → Fill Level: 9%
+Bin 4 (School Zone) → Fill Level: 7%
+Bin 5 (Market Area) → Fill Level: 23%
+
+--- Waste Collection Report ---
+Total bins monitored: 5
+Average bin fill level: 11.00%
+Estimated waste volume today: 55 units
+This data supports SDG 11 by optimizing waste collection routes.
+
+⏱️  Simulation Cycle 2
+
+--- Checking Bin Status ---
+Bin 1 (Community Park) → Fill Level: 11%
+Bin 2 (Downtown) → Fill Level: 27%
+Bin 3 (Residential Area) → Fill Level: 30%
+Bin 4 (School Zone) → Fill Level: 23%
+Bin 5 (Market Area) → Fill Level: 37%
+
+--- Waste Collection Report ---
+Total bins monitored: 5
+Average bin fill level: 25.60%
+Estimated waste volume today: 128 units
+This data supports SDG 11 by optimizing waste collection routes.
+
+⏱️  Simulation Cycle 3
+
+--- Checking Bin Status ---
+Bin 1 (Community Park) → Fill Level: 19%
+Bin 2 (Downtown) → Fill Level: 37%
+Bin 3 (Residential Area) → Fill Level: 47%
+Bin 4 (School Zone) → Fill Level: 29%
+Bin 5 (Market Area) → Fill Level: 52%
+
+--- Waste Collection Report ---
+Total bins monitored: 5
+Average bin fill level: 36.80%
+Estimated waste volume today: 184 units
+This data supports SDG 11 by optimizing waste collection routes.
